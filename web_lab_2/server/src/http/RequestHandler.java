@@ -16,7 +16,7 @@ public class RequestHandler {
 
     private final Validator validator = new Validator();
     private final AreaChecker areaChecker = new AreaChecker();
-    private final ResultStorage storage = new ResultStorage(); // kept between requests
+    private final ResultStorage storage = new ResultStorage("results.txt"); // kept between requests and saved to results.txt
 
     public void handle() {
         long start = System.nanoTime();
